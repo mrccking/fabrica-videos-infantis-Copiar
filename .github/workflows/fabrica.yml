@@ -1,0 +1,16 @@
+
+name: Fabrica de Videos Infantis
+
+on:
+  workflow_dispatch:
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Iniciar fabrica
+        run: echo "Nossa fabrica esta funcionando!"
+
+      - name: Verificar Python
+        run: python --version
